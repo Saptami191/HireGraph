@@ -1,0 +1,211 @@
+{
+  "summary": "The search retrieved 250 ad rows and retained 3 unique directly relevant postings. Of those, 3 were posted in the last 30 days. Hiring outlook is directional because job postings do not measure candidate supply.",
+  "retrieved_count": 250,
+  "relevant_count": 3,
+  "oldest_posting": "2026-11-12T17:54:20Z",
+  "newest_posting": "2026-12-11T07:48:22Z",
+  "recent_count_30_days": 3,
+  "top_employers": {
+    "Judge Group, Inc.": 1,
+    "Ledgent Technology": 1,
+    "Woongjin, Inc": 1
+  },
+  "skills": {
+    "CSS": 2,
+    "HTML": 2,
+    "JavaScript": 2,
+    "React.js": 2,
+    "REST APIs": 2,
+    "backend systems": 1,
+    "SQL": 1
+  },
+  "compensation": null,
+  "insights": [
+    {
+      "statement": "3 of 3 relevant postings were created in the last 30 days.",
+      "confidence": "Low",
+      "evidence_count": 3
+    },
+    {
+      "statement": "CSS was the most frequently evidenced skill in directly relevant postings.",
+      "confidence": "Low",
+      "evidence_count": 2
+    }
+  ],
+  "suggested_title": "Mid. Software Engineer",
+  "suggested_salary_band": null,
+  "salary_recommendation_reason": "There are too few eligible annual salary observations.",
+  "suggested_skills": [
+    "CSS",
+    "HTML",
+    "JavaScript",
+    "React.js",
+    "REST APIs",
+    "backend systems",
+    "SQL"
+  ],
+  "outlook": "Competitive",
+  "outlook_basis": "Neutral placeholder because the relevant sample is below 30. Hiring outlook is directional because job postings do not measure candidate supply.",
+  "evidence": [
+    {
+      "provider_id": "5963742539",
+      "title": "Mid. Software Engineer",
+      "employer": "Ledgent Technology",
+      "location": "Plano, Collin County",
+      "url": "https://www.adzuna.com/land/ad/5963742539?se=FpjWQy_28RGyivIRQCfCHQ&utm_medium=api&v=B56BD36867E80343AAFF29117830B05B2A175148",
+      "created": "2026-11-12T17:54:20Z",
+      "salary": {
+        "minimum": 103830.91,
+        "maximum": 103830.91,
+        "predicted": true,
+        "raw_minimum": "103830.91",
+        "raw_maximum": "103830.91",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "US",
+        "Texas",
+        "Collin County",
+        "Plano"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5989976703",
+      "title": "Software Engineer (Mid-Level)",
+      "employer": "Judge Group, Inc.",
+      "location": "South Lake, Tarrant County",
+      "url": "https://www.adzuna.com/land/ad/5989976703?se=FpjWQy_28RGyivIRQCfCHQ&utm_medium=api&v=C212A706AA76CF4AF1595686847FF62EA482B131",
+      "created": "2026-12-04T15:17:31Z",
+      "salary": {
+        "minimum": 166275.67,
+        "maximum": 166275.67,
+        "predicted": true,
+        "raw_minimum": "166275.67",
+        "raw_maximum": "166275.67",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "US",
+        "Texas",
+        "Tarrant County",
+        "South Lake"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5999648571",
+      "title": "Mid. Software Engineer",
+      "employer": "Woongjin, Inc",
+      "location": "Plano, Collin County",
+      "url": "https://www.adzuna.com/details/5999648571?utm_medium=api",
+      "created": "2026-12-11T07:48:22Z",
+      "salary": {
+        "minimum": 70597.44,
+        "maximum": 70597.44,
+        "predicted": true,
+        "raw_minimum": "70597.44",
+        "raw_maximum": "70597.44",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "US",
+        "Texas",
+        "Collin County",
+        "Plano"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    }
+  ],
+  "salary_exclusions": {
+    "ambiguous_period": 3
+  },
+  "synthetic": false,
+  "request": {
+    "role": "Software Engineer",
+    "country": "us",
+    "location": "Texas",
+    "nationwide": false,
+    "seniority": "mid",
+    "max_days_old": null
+  },
+  "search_plan": {
+    "title_variants": [
+      "Software Engineer",
+      "Software Developer",
+      "Programmer",
+      "Software Craftsperson",
+      "Software Development Engineer",
+      "Coder",
+      "Application Developer"
+    ],
+    "country": "us",
+    "location": "Texas",
+    "seniority": "mid",
+    "max_days_old": 60,
+    "target": 200
+  },
+  "clarification_history": [
+    {
+      "questions": [
+        {
+          "field": "role",
+          "question": "What specific job title or role should the search target?"
+        }
+      ],
+      "answer": "Role: Software Engineer. Seniority: Mid-level. Location: Texas, United States. Work arrangement: Any."
+    }
+  ],
+  "notes": [
+    "Search broadening rounds: 1.",
+    "Adzuna HTTP attempts: 5 of 5.",
+    "Posting-analysis requests: 2 of 14. Failed batches: 0.",
+    "Semantic coverage: 3 of 3 in-scope unique postings.",
+    "Retrieved counts include repeat rows. Relevant counts describe the observed sample only.",
+    "Employer names are as listed and may identify agencies.",
+    "Source of salary and vacancy data: The Adzuna API (https://www.adzuna.co.uk/)."
+  ],
+  "assumptions": [
+    "The final search window was 60 days."
+  ],
+  "warnings": [
+    {
+      "code": "http_budget",
+      "message": "The run reached its Adzuna HTTP request limit.",
+      "status": null
+    },
+    {
+      "code": "small_sample",
+      "message": "Fewer than 30 directly relevant ads were available.",
+      "status": null
+    },
+    {
+      "code": "below_target",
+      "message": "The relevant sample fell below the configured target.",
+      "status": null
+    },
+    {
+      "code": "limited_compensation",
+      "message": "Annual compensation requires at least three eligible non-predicted observations.",
+      "status": null
+    }
+  ]
+}

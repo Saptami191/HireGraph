@@ -1,0 +1,2628 @@
+{
+  "summary": "The search retrieved 148 ad rows and retained 91 unique directly relevant postings. Of those, 89 were posted in the last 30 days. Hiring outlook is directional because job postings do not measure candidate supply.",
+  "retrieved_count": 148,
+  "relevant_count": 91,
+  "oldest_posting": "2026-11-12T09:57:23Z",
+  "newest_posting": "2026-12-12T10:21:04Z",
+  "recent_count_30_days": 89,
+  "top_employers": {
+    "Data Idols": 4,
+    "Hays Specialist Recruitment Limited": 3,
+    "Hays Technology": 3,
+    "SR2 REC LTD": 3,
+    "Arcas Technology Ltd": 2,
+    "MW Eat": 2,
+    "Robert Half": 2,
+    "Akkodis": 1
+  },
+  "skills": {
+    "data": 14,
+    "Data Analyst": 9,
+    "Power BI": 7,
+    "Senior Data Analyst": 7,
+    "analytics": 6,
+    "AI": 5,
+    "dashboards": 5,
+    "data analysis": 5
+  },
+  "compensation": {
+    "currency": "GBP",
+    "sample_size": 5,
+    "median_midpoint": 60000.0,
+    "median_minimum": null,
+    "median_maximum": null,
+    "q1": 47500.0,
+    "q3": 80000.0
+  },
+  "insights": [
+    {
+      "statement": "89 of 91 relevant postings were created in the last 30 days.",
+      "confidence": "Medium",
+      "evidence_count": 91
+    },
+    {
+      "statement": "data was the most frequently evidenced skill in directly relevant postings.",
+      "confidence": "Low",
+      "evidence_count": 14
+    }
+  ],
+  "suggested_title": "Senior Data Analyst",
+  "suggested_salary_band": null,
+  "salary_recommendation_reason": "There are too few eligible annual salary observations.",
+  "suggested_skills": [
+    "data",
+    "Data Analyst",
+    "Power BI",
+    "Senior Data Analyst",
+    "analytics",
+    "AI",
+    "dashboards",
+    "data analysis"
+  ],
+  "outlook": "Competitive",
+  "outlook_basis": "Recent posting activity falls between the heuristic cutoffs. Hiring outlook is directional because job postings do not measure candidate supply.",
+  "evidence": [
+    {
+      "provider_id": "5968768358",
+      "title": "Data Analyst",
+      "employer": "SR2 REC LTD",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5968768358?utm_medium=api",
+      "created": "2026-11-17T07:20:01Z",
+      "salary": {
+        "minimum": 208000.0,
+        "maximum": 221000.0,
+        "predicted": false,
+        "raw_minimum": "208000",
+        "raw_maximum": "221000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5969341798",
+      "title": "Data Analyst",
+      "employer": "SR2 REC LTD",
+      "location": "St Paul's, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5969341798?utm_medium=api",
+      "created": "2026-11-17T19:59:37Z",
+      "salary": {
+        "minimum": 130000.0,
+        "maximum": 156000.0,
+        "predicted": false,
+        "raw_minimum": "130000",
+        "raw_maximum": "156000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "St Paul's"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5999891191",
+      "title": "Data Analyst",
+      "employer": "Profectus Recruitment",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5999891191?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=425786561BDDEB0E6A90A45588FB7119CEAD72F2",
+      "created": "2026-12-11T16:10:55Z",
+      "salary": {
+        "minimum": 38000.0,
+        "maximum": 45000.0,
+        "predicted": false,
+        "raw_minimum": "38000",
+        "raw_maximum": "45000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5993717370",
+      "title": "Data Analyst",
+      "employer": "Technify Talent Limited",
+      "location": "Farringdon, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5993717370?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=D9019B208AD183F71EA46A756D43944182C75BCC",
+      "created": "2026-12-07T22:04:06Z",
+      "salary": {
+        "minimum": 104000.0,
+        "maximum": 117000.0,
+        "predicted": false,
+        "raw_minimum": "104000",
+        "raw_maximum": "117000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Farringdon"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5968619543",
+      "title": "Data Analyst",
+      "employer": "Nomia",
+      "location": "Waterloo, South East London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5968619543?utm_medium=api",
+      "created": "2026-11-17T05:08:38Z",
+      "salary": {
+        "minimum": 35168.13,
+        "maximum": 35168.13,
+        "predicted": true,
+        "raw_minimum": "35168.13",
+        "raw_maximum": "35168.13",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "South East London",
+        "Waterloo"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5969430435",
+      "title": "Data Analyst",
+      "employer": "Harnham - Data & Analytics Recruitment",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5969430435?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=2E2CE1820E997F4EED189F335674F42D2FE63AE4",
+      "created": "2026-11-17T22:26:51Z",
+      "salary": {
+        "minimum": 40000.0,
+        "maximum": 60000.0,
+        "predicted": false,
+        "raw_minimum": "40000",
+        "raw_maximum": "60000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5970392973",
+      "title": "Data Analyst",
+      "employer": "Arcas Technology Ltd",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5970392973?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=04F779DD140E81DE14F3D8ACCE6DE103B4C6C6DB",
+      "created": "2026-11-18T14:23:08Z",
+      "salary": {
+        "minimum": 45000.0,
+        "maximum": 50000.0,
+        "predicted": false,
+        "raw_minimum": "45000",
+        "raw_maximum": "50000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5997892610",
+      "title": "Data Analyst",
+      "employer": "Arcas Technology Ltd",
+      "location": "Moorgate, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5997892610?utm_medium=api",
+      "created": "2026-12-10T13:21:38Z",
+      "salary": {
+        "minimum": 45000.0,
+        "maximum": 50000.0,
+        "predicted": false,
+        "raw_minimum": "45000",
+        "raw_maximum": "50000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": "GBP",
+        "period": "annual",
+        "period_source": "matched_ad_text",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Moorgate"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5983278437",
+      "title": "Data Analyst",
+      "employer": "ISS UK",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5983278437?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=F2B7759409E41F3B34D2A7504DA50D459ADCA843",
+      "created": "2026-11-30T10:43:06Z",
+      "salary": {
+        "minimum": 38514.87,
+        "maximum": 38514.87,
+        "predicted": true,
+        "raw_minimum": "38514.87",
+        "raw_maximum": "38514.87",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5970451089",
+      "title": "Senior Data Analyst",
+      "employer": "MW Eat",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5970451089?utm_medium=api",
+      "created": "2026-11-18T15:11:43Z",
+      "salary": {
+        "minimum": 30000.0,
+        "maximum": 35000.0,
+        "predicted": false,
+        "raw_minimum": "30000",
+        "raw_maximum": "35000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "part_time"
+    },
+    {
+      "provider_id": "5981486190",
+      "title": "Senior Data Analyst",
+      "employer": "Data Idols",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5981486190?utm_medium=api",
+      "created": "2026-11-28T07:34:51Z",
+      "salary": {
+        "minimum": 75000.0,
+        "maximum": 85000.0,
+        "predicted": false,
+        "raw_minimum": "75000",
+        "raw_maximum": "85000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": "GBP",
+        "period": "annual",
+        "period_source": "matched_ad_text",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5990297004",
+      "title": "Staff Data Analyst",
+      "employer": "Data Idols",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5990297004?utm_medium=api",
+      "created": "2026-12-05T01:55:23Z",
+      "salary": {
+        "minimum": 85000.0,
+        "maximum": 105000.0,
+        "predicted": false,
+        "raw_minimum": "85000",
+        "raw_maximum": "105000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5964588754",
+      "title": "Data & AI Analyst",
+      "employer": "Avanade",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5964588754?utm_medium=api",
+      "created": "2026-11-13T13:40:12Z",
+      "salary": {
+        "minimum": 54335.66,
+        "maximum": 54335.66,
+        "predicted": true,
+        "raw_minimum": "54335.66",
+        "raw_maximum": "54335.66",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5977098488",
+      "title": "Energy Data Analyst (Remote)",
+      "employer": "Ember",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977098488?utm_medium=api",
+      "created": "2026-11-24T12:12:26Z",
+      "salary": {
+        "minimum": 34924.0,
+        "maximum": 51222.0,
+        "predicted": false,
+        "raw_minimum": "34924",
+        "raw_maximum": "51222",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5978050525",
+      "title": "Senior Marketing Data Analyst",
+      "employer": "Square One Resources",
+      "location": "The City, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978050525?utm_medium=api",
+      "created": "2026-11-25T07:30:25Z",
+      "salary": {
+        "minimum": 123500.0,
+        "maximum": 133900.0,
+        "predicted": false,
+        "raw_minimum": "123500",
+        "raw_maximum": "133900",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "The City"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5973212314",
+      "title": "Senior Finance Data Analyst",
+      "employer": "Oliver James Associates",
+      "location": "The City, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5973212314?utm_medium=api",
+      "created": "2026-11-20T19:25:06Z",
+      "salary": {
+        "minimum": 0.0,
+        "maximum": 70000.0,
+        "predicted": false,
+        "raw_minimum": "0",
+        "raw_maximum": "70000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "The City"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5981770974",
+      "title": "Data Analyst - SC Cleared",
+      "employer": "Searchability  Ltd",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5981770974?utm_medium=api",
+      "created": "2026-11-28T13:07:40Z",
+      "salary": {
+        "minimum": 40000.0,
+        "maximum": 60000.0,
+        "predicted": false,
+        "raw_minimum": "40000",
+        "raw_maximum": "60000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5986331388",
+      "title": "Lead Data Analyst",
+      "employer": "AWD online",
+      "location": "Croydon, London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5986331388?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=4BBFC674C6CB263FAA3B579D000395595F5A51F5",
+      "created": "2026-12-02T13:44:37Z",
+      "salary": {
+        "minimum": 61447.0,
+        "maximum": 61447.0,
+        "predicted": false,
+        "raw_minimum": "61447",
+        "raw_maximum": "61447",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Croydon"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5970680896",
+      "title": "Systems Data Analyst",
+      "employer": "VIA MATCH LIMITED",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5970680896?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=F6BD765F6FE6DB8AACF9A1A34BDBF1674E6C4D17",
+      "created": "2026-11-18T18:30:08Z",
+      "salary": {
+        "minimum": 40000.0,
+        "maximum": 80000.0,
+        "predicted": false,
+        "raw_minimum": "40000",
+        "raw_maximum": "80000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": "GBP",
+        "period": "annual",
+        "period_source": "matched_ad_text",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5998043809",
+      "title": "Senior Data Analyst",
+      "employer": "Royal College of Anaesthetists",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5998043809?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=CA18AA8A7553E666201981867416AC226BCFCE0A",
+      "created": "2026-12-10T16:13:53Z",
+      "salary": {
+        "minimum": 49316.0,
+        "maximum": 49316.0,
+        "predicted": false,
+        "raw_minimum": "49316",
+        "raw_maximum": "49316",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5998041864",
+      "title": "Business Data Analyst",
+      "employer": "Proactive Appointments",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5998041864?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=D4D6BB96FEDDD7DD33E9D6B507C69F0843149A0B",
+      "created": "2026-12-10T16:11:23Z",
+      "salary": {
+        "minimum": 70000.0,
+        "maximum": 80000.0,
+        "predicted": false,
+        "raw_minimum": "70000",
+        "raw_maximum": "80000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5981031247",
+      "title": "Senior Data Analyst",
+      "employer": "Data Idols",
+      "location": "Farringdon, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5981031247?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=0CC01E562606241FFCFBC06C7E7528ED54917155",
+      "created": "2026-11-27T18:56:13Z",
+      "salary": {
+        "minimum": 75000.0,
+        "maximum": 85000.0,
+        "predicted": false,
+        "raw_minimum": "75000",
+        "raw_maximum": "85000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": "GBP",
+        "period": "annual",
+        "period_source": "matched_ad_text",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Farringdon"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5962892955",
+      "title": "Senior Data Analyst",
+      "employer": "SheMed",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5962892955?utm_medium=api",
+      "created": "2026-11-12T10:01:52Z",
+      "salary": {
+        "minimum": 166400.0,
+        "maximum": 166400.0,
+        "predicted": false,
+        "raw_minimum": "166400",
+        "raw_maximum": "166400",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5962888230",
+      "title": "Principal Data Analyst",
+      "employer": "Experienced Consultants",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5962888230?utm_medium=api",
+      "created": "2026-11-12T09:57:23Z",
+      "salary": {
+        "minimum": 65559.32,
+        "maximum": 65559.32,
+        "predicted": true,
+        "raw_minimum": "65559.32",
+        "raw_maximum": "65559.32",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5968349937",
+      "title": "Product Data Analyst",
+      "employer": "Pixel Coding Limited",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5968349937?utm_medium=api",
+      "created": "2026-11-17T00:39:48Z",
+      "salary": {
+        "minimum": 56450.76,
+        "maximum": 56450.76,
+        "predicted": true,
+        "raw_minimum": "56450.76",
+        "raw_maximum": "56450.76",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5971454651",
+      "title": "Senior Data Analyst",
+      "employer": "CHEP",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5971454651?utm_medium=api",
+      "created": "2026-11-19T09:56:09Z",
+      "salary": {
+        "minimum": 58838.49,
+        "maximum": 58838.49,
+        "predicted": true,
+        "raw_minimum": "58838.49",
+        "raw_maximum": "58838.49",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5973943507",
+      "title": "FCC Data Analyst",
+      "employer": "Capgemini",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5973943507?utm_medium=api",
+      "created": "2026-11-21T10:19:51Z",
+      "salary": {
+        "minimum": 45794.72,
+        "maximum": 45794.72,
+        "predicted": true,
+        "raw_minimum": "45794.72",
+        "raw_maximum": "45794.72",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5974914283",
+      "title": "Senior Data Analyst",
+      "employer": "Flatiron Health",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5974914283?utm_medium=api",
+      "created": "2026-11-22T10:06:57Z",
+      "salary": {
+        "minimum": 54498.14,
+        "maximum": 54498.14,
+        "predicted": true,
+        "raw_minimum": "54498.14",
+        "raw_maximum": "54498.14",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5978563648",
+      "title": "Product Data Analyst",
+      "employer": "Team Creation",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978563648?utm_medium=api",
+      "created": "2026-11-25T15:04:23Z",
+      "salary": {
+        "minimum": 47476.41,
+        "maximum": 47476.41,
+        "predicted": true,
+        "raw_minimum": "47476.41",
+        "raw_maximum": "47476.41",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5978559069",
+      "title": "Lead Data Analyst",
+      "employer": "YouLend",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978559069?utm_medium=api",
+      "created": "2026-11-25T15:03:46Z",
+      "salary": {
+        "minimum": 64532.82,
+        "maximum": 64532.82,
+        "predicted": true,
+        "raw_minimum": "64532.82",
+        "raw_maximum": "64532.82",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5978560275",
+      "title": "Lead Data Analyst",
+      "employer": "Fussy",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978560275?utm_medium=api",
+      "created": "2026-11-25T15:03:58Z",
+      "salary": {
+        "minimum": 84608.9,
+        "maximum": 84608.9,
+        "predicted": true,
+        "raw_minimum": "84608.9",
+        "raw_maximum": "84608.9",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5978563651",
+      "title": "IT Data Analyst",
+      "employer": "Steamship Mutual",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978563651?utm_medium=api",
+      "created": "2026-11-25T15:04:23Z",
+      "salary": {
+        "minimum": 51489.66,
+        "maximum": 51489.66,
+        "predicted": true,
+        "raw_minimum": "51489.66",
+        "raw_maximum": "51489.66",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5978554072",
+      "title": "Senior Data Analyst",
+      "employer": "Eucalyptus",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5978554072?utm_medium=api",
+      "created": "2026-11-25T15:03:14Z",
+      "salary": {
+        "minimum": 45649.65,
+        "maximum": 45649.65,
+        "predicted": true,
+        "raw_minimum": "45649.65",
+        "raw_maximum": "45649.65",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5983667295",
+      "title": "Senior Data Analyst",
+      "employer": "TXP Technology x People",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5983667295?utm_medium=api",
+      "created": "2026-11-30T23:18:56Z",
+      "salary": {
+        "minimum": 156000.0,
+        "maximum": 156000.0,
+        "predicted": false,
+        "raw_minimum": "156000",
+        "raw_maximum": "156000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5970687719",
+      "title": "Senior Data Analyst",
+      "employer": "TXP",
+      "location": "Farringdon, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5970687719?utm_medium=api",
+      "created": "2026-11-18T18:36:31Z",
+      "salary": {
+        "minimum": 0.0,
+        "maximum": 156000.0,
+        "predicted": false,
+        "raw_minimum": "0",
+        "raw_maximum": "156000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Farringdon"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5996339439",
+      "title": "Broker Data Analyst",
+      "employer": "Harrison Holgate",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5996339439?utm_medium=api",
+      "created": "2026-12-09T18:06:53Z",
+      "salary": {
+        "minimum": 70000.0,
+        "maximum": 120000.0,
+        "predicted": false,
+        "raw_minimum": "70000",
+        "raw_maximum": "120000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5989753835",
+      "title": "Staff Data Analyst",
+      "employer": "Data Idols",
+      "location": "Farringdon, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989753835?se=KhDUCi_28RGtX7yeciEipw&utm_medium=api&v=4DCE13E831E973F89F38A67703EDC78255D91D9C",
+      "created": "2026-12-04T15:42:51Z",
+      "salary": {
+        "minimum": 85000.0,
+        "maximum": 105000.0,
+        "predicted": false,
+        "raw_minimum": "85000",
+        "raw_maximum": "105000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Farringdon"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5995846716",
+      "title": "Data Analyst - Treasury",
+      "employer": "Teya",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5995846716?utm_medium=api",
+      "created": "2026-12-09T10:29:53Z",
+      "salary": {
+        "minimum": 65850.88,
+        "maximum": 65850.88,
+        "predicted": true,
+        "raw_minimum": "65850.88",
+        "raw_maximum": "65850.88",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5997891835",
+      "title": "Trainee Data Analyst",
+      "employer": "Aston Pearl Accountants",
+      "location": "Beddington, Croydon",
+      "url": "https://www.adzuna.co.uk/jobs/details/5997891835?utm_medium=api",
+      "created": "2026-12-10T13:21:34Z",
+      "salary": {
+        "minimum": 20000.0,
+        "maximum": 21000.0,
+        "predicted": false,
+        "raw_minimum": "20000",
+        "raw_maximum": "21000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": "GBP",
+        "period": "annual",
+        "period_source": "matched_ad_text",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Croydon",
+        "Beddington"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5999754587",
+      "title": "Junior Data Analyst",
+      "employer": "Communitas Clinics",
+      "location": "Beddington, Croydon",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999754587?utm_medium=api",
+      "created": "2026-12-11T13:25:07Z",
+      "salary": {
+        "minimum": 35193.0,
+        "maximum": 35193.0,
+        "predicted": false,
+        "raw_minimum": "35193",
+        "raw_maximum": "35193",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": "GBP",
+        "period": "annual",
+        "period_source": "matched_ad_text",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Croydon",
+        "Beddington"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "6000423955",
+      "title": "Senior Data Analyst",
+      "employer": "",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000423955?utm_medium=api",
+      "created": "2026-12-12T01:13:27Z",
+      "salary": {
+        "minimum": 40000.0,
+        "maximum": 60000.0,
+        "predicted": false,
+        "raw_minimum": "40000",
+        "raw_maximum": "60000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5971928653",
+      "title": "Senior Data Analyst",
+      "employer": "MW Eat",
+      "location": "Hyde Park, West London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5971928653?utm_medium=api",
+      "created": "2026-11-19T17:21:18Z",
+      "salary": {
+        "minimum": 35000.0,
+        "maximum": 35000.0,
+        "predicted": false,
+        "raw_minimum": "35000",
+        "raw_maximum": "35000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "West London",
+        "Hyde Park"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5987605629",
+      "title": "Data Analyst - Trust",
+      "employer": "Trustpilot",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987605629?utm_medium=api",
+      "created": "2026-12-03T10:04:23Z",
+      "salary": {
+        "minimum": 43862.38,
+        "maximum": 43862.38,
+        "predicted": true,
+        "raw_minimum": "43862.38",
+        "raw_maximum": "43862.38",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5977503568",
+      "title": "SC Cleared Data Analyst - Remote",
+      "employer": "SR2 REC LTD",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5977503568?utm_medium=api",
+      "created": "2026-11-24T19:31:24Z",
+      "salary": {
+        "minimum": 117000.0,
+        "maximum": 117260.0,
+        "predicted": false,
+        "raw_minimum": "117000",
+        "raw_maximum": "117260",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5978299610",
+      "title": "Senior Marketing Data Analyst",
+      "employer": "IntaPeople",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5978299610?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=13CFF05518D5A05BA8C9B0375F1F9DEC6C2CF37D",
+      "created": "2026-11-25T12:46:49Z",
+      "salary": {
+        "minimum": 117000.0,
+        "maximum": 130000.0,
+        "predicted": false,
+        "raw_minimum": "117000",
+        "raw_maximum": "130000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5980047965",
+      "title": "Data Analyst - Mortgage Migration",
+      "employer": "Hays Technology",
+      "location": "Farringdon, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5980047965?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=9C1E8491419F53E252157FA0C01BB338888D06BF",
+      "created": "2026-11-26T20:56:00Z",
+      "salary": {
+        "minimum": 9100.0,
+        "maximum": 104000.0,
+        "predicted": false,
+        "raw_minimum": "9100",
+        "raw_maximum": "104000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Farringdon"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5983479462",
+      "title": "Data Analyst - Customer Journey",
+      "employer": "Executive Facilities",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5983479462?utm_medium=api",
+      "created": "2026-11-30T17:29:59Z",
+      "salary": {
+        "minimum": 80600.0,
+        "maximum": 80600.0,
+        "predicted": false,
+        "raw_minimum": "80600",
+        "raw_maximum": "80600",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5987623019",
+      "title": "Internal Audit Data Analyst",
+      "employer": "Mitsubishi UFJ Financial Group",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987623019?utm_medium=api",
+      "created": "2026-12-03T10:12:26Z",
+      "salary": {
+        "minimum": 71585.1,
+        "maximum": 71585.1,
+        "predicted": true,
+        "raw_minimum": "71585.1",
+        "raw_maximum": "71585.1",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5989717365",
+      "title": "Data Analyst, Wealth Analytics",
+      "employer": "National Westminster Bank Plc",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989717365?utm_medium=api",
+      "created": "2026-12-04T15:03:44Z",
+      "salary": {
+        "minimum": 40099.66,
+        "maximum": 40099.66,
+        "predicted": true,
+        "raw_minimum": "40099.66",
+        "raw_maximum": "40099.66",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5980049241",
+      "title": "Data Analyst - Mortgage Migration",
+      "employer": "Hays Specialist Recruitment Limited",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5980049241?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=AD4606A49866B7DD95F1F53B662C71CA9C38FFC4",
+      "created": "2026-11-26T20:59:44Z",
+      "salary": {
+        "minimum": 104000.0,
+        "maximum": 104000.0,
+        "predicted": false,
+        "raw_minimum": "104000",
+        "raw_maximum": "104000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5970096077",
+      "title": "Senior Data Analyst, Product",
+      "employer": "Lawhive",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5970096077?utm_medium=api",
+      "created": "2026-11-18T09:53:01Z",
+      "salary": {
+        "minimum": 80000.0,
+        "maximum": 100000.0,
+        "predicted": false,
+        "raw_minimum": "80000",
+        "raw_maximum": "100000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5987628610",
+      "title": "Senior Data Analyst - Fraud",
+      "employer": "Moniepoint",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5987628610?utm_medium=api",
+      "created": "2026-12-03T10:15:45Z",
+      "salary": {
+        "minimum": 57728.19,
+        "maximum": 57728.19,
+        "predicted": true,
+        "raw_minimum": "57728.19",
+        "raw_maximum": "57728.19",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5997279951",
+      "title": "Data Analyst - Credit Risk",
+      "employer": "Liberis",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5997279951?utm_medium=api",
+      "created": "2026-12-10T10:23:57Z",
+      "salary": {
+        "minimum": 54185.54,
+        "maximum": 54185.54,
+        "predicted": true,
+        "raw_minimum": "54185.54",
+        "raw_maximum": "54185.54",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5997893196",
+      "title": "Data Analyst - Mortgage Migration",
+      "employer": "Hays Technology",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5997893196?utm_medium=api",
+      "created": "2026-12-10T13:21:43Z",
+      "salary": {
+        "minimum": 45705.5,
+        "maximum": 45705.5,
+        "predicted": true,
+        "raw_minimum": "45705.5",
+        "raw_maximum": "45705.5",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5970730037",
+      "title": "Senior Data Analyst, Fixed Income Data Operations",
+      "employer": "Vertus Partners Ltd",
+      "location": "Bishopsgate, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5970730037?utm_medium=api",
+      "created": "2026-11-18T19:49:54Z",
+      "salary": {
+        "minimum": 60000.0,
+        "maximum": 75000.0,
+        "predicted": false,
+        "raw_minimum": "60000",
+        "raw_maximum": "75000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Bishopsgate"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5994907323",
+      "title": "Data Analyst - Product Team (Financial Data & Reporting)",
+      "employer": "INSIGHT INTERNATIONAL  Limited",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5994907323?utm_medium=api",
+      "created": "2026-12-08T18:59:09Z",
+      "salary": {
+        "minimum": 55541.02,
+        "maximum": 55541.02,
+        "predicted": true,
+        "raw_minimum": "55541.02",
+        "raw_maximum": "55541.02",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5989939455",
+      "title": "Finance Data Analyst -TOP INVESTMENT Firm",
+      "employer": "Robert Half",
+      "location": "Southwark, South East London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989939455?utm_medium=api",
+      "created": "2026-12-04T19:45:45Z",
+      "salary": {
+        "minimum": 0.0,
+        "maximum": 66000.0,
+        "predicted": false,
+        "raw_minimum": "0",
+        "raw_maximum": "66000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "South East London",
+        "Southwark"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5988481357",
+      "title": "Sector Data Analyst (Consumer, Healthcare & Industrials)",
+      "employer": "Selby Jennings London",
+      "location": "The City, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5988481357?utm_medium=api",
+      "created": "2026-12-03T19:49:26Z",
+      "salary": {
+        "minimum": 73224.43,
+        "maximum": 73224.43,
+        "predicted": true,
+        "raw_minimum": "73224.43",
+        "raw_maximum": "73224.43",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "The City"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5973187762",
+      "title": "Business & Data Analyst – Enterprise Data Platform",
+      "employer": "Vbeyond",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5973187762?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=EF188ABDED0FB75710D376C3D892293BA3CF5CC9",
+      "created": "2026-11-20T18:32:10Z",
+      "salary": {
+        "minimum": 86776.15,
+        "maximum": 86776.15,
+        "predicted": true,
+        "raw_minimum": "86776.15",
+        "raw_maximum": "86776.15",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5963795405",
+      "title": "Data Analyst – Private Lessons & Tutoring",
+      "employer": "FindTutors",
+      "location": "Waterloo, South East London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5963795405?utm_medium=api",
+      "created": "2026-11-13T01:08:43Z",
+      "salary": {
+        "minimum": 44060.43,
+        "maximum": 44060.43,
+        "predicted": true,
+        "raw_minimum": "44060.43",
+        "raw_maximum": "44060.43",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "South East London",
+        "Waterloo"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5979388149",
+      "title": "Life Science Data Analyst, DxBooks",
+      "employer": "DeciBio Consulting",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5979388149?utm_medium=api",
+      "created": "2026-11-26T09:54:37Z",
+      "salary": {
+        "minimum": 82000.0,
+        "maximum": 82000.0,
+        "predicted": false,
+        "raw_minimum": "82000",
+        "raw_maximum": "82000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5981636422",
+      "title": "Principal Data Analyst (18m FTC)",
+      "employer": "Zilch",
+      "location": "Victoria, South West London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5981636422?utm_medium=api",
+      "created": "2026-11-28T09:45:35Z",
+      "salary": {
+        "minimum": 416000.0,
+        "maximum": 416000.0,
+        "predicted": false,
+        "raw_minimum": "416000",
+        "raw_maximum": "416000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "South West London",
+        "Victoria"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5983479774",
+      "title": "Data Analyst - Retail Media Insights",
+      "employer": "Sanderson",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5983479774?utm_medium=api",
+      "created": "2026-11-30T17:30:02Z",
+      "salary": {
+        "minimum": 130000.0,
+        "maximum": 143000.0,
+        "predicted": false,
+        "raw_minimum": "130000",
+        "raw_maximum": "143000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5969090657",
+      "title": "Technical Data Analyst (AI & Python)",
+      "employer": "Akkodis",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5969090657?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=4BD8A282F71B45B793A80A58F8EF764642618E28",
+      "created": "2026-11-17T14:03:19Z",
+      "salary": {
+        "minimum": 182000.0,
+        "maximum": 208000.0,
+        "predicted": false,
+        "raw_minimum": "182000",
+        "raw_maximum": "208000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5970086579",
+      "title": "Data Analyst - Internal Applicants Only",
+      "employer": "Borough of Waltham Forest",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5970086579?utm_medium=api",
+      "created": "2026-11-18T09:47:32Z",
+      "salary": {
+        "minimum": 47262.0,
+        "maximum": 53919.0,
+        "predicted": false,
+        "raw_minimum": "47262",
+        "raw_maximum": "53919",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "6000990315",
+      "title": "Senior Data Analyst – Revenue Intelligence",
+      "employer": "Kpler",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000990315?utm_medium=api",
+      "created": "2026-12-12T10:21:04Z",
+      "salary": {
+        "minimum": 58332.91,
+        "maximum": 58332.91,
+        "predicted": true,
+        "raw_minimum": "58332.91",
+        "raw_maximum": "58332.91",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5989663725",
+      "title": "Finance Data Analyst -TOP INVESTMENT Firm",
+      "employer": "Robert Half",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5989663725?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=277574AC3E504E240D636240AABCE37832EFE5F4",
+      "created": "2026-12-04T13:47:26Z",
+      "salary": {
+        "minimum": 66000.0,
+        "maximum": 66000.0,
+        "predicted": false,
+        "raw_minimum": "66000",
+        "raw_maximum": "66000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5980171305",
+      "title": "Senior Payments Data Analyst - Insight analytics",
+      "employer": "CPJ",
+      "location": "Chiswick, West London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5980171305?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=968E5FF4134F7AFC0BE5991ED29D0E03BB1205EA",
+      "created": "2026-11-27T00:54:52Z",
+      "salary": {
+        "minimum": 117000.0,
+        "maximum": 117000.0,
+        "predicted": false,
+        "raw_minimum": "117000",
+        "raw_maximum": "117000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "West London",
+        "Chiswick"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5983279538",
+      "title": "Senior Data Analyst (D&D UK)",
+      "employer": "Jacobs",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5983279538?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=4EECD8B0EA40CDB999B6EBF265ACE39F80F371DA",
+      "created": "2026-11-30T10:43:30Z",
+      "salary": {
+        "minimum": 63337.96,
+        "maximum": 63337.96,
+        "predicted": true,
+        "raw_minimum": "63337.96",
+        "raw_maximum": "63337.96",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5980566100",
+      "title": "Senior Data Analyst, Cross-Border Payments",
+      "employer": "Western Union",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5980566100?utm_medium=api",
+      "created": "2026-11-27T09:57:02Z",
+      "salary": {
+        "minimum": 51281.54,
+        "maximum": 51281.54,
+        "predicted": true,
+        "raw_minimum": "51281.54",
+        "raw_maximum": "51281.54",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5963459556",
+      "title": "Senior Data & Insights Analyst",
+      "employer": "Zero100",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5963459556?utm_medium=api",
+      "created": "2026-11-12T16:47:53Z",
+      "salary": {
+        "minimum": 75252.49,
+        "maximum": 75252.49,
+        "predicted": true,
+        "raw_minimum": "75252.49",
+        "raw_maximum": "75252.49",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5997269093",
+      "title": "Delivery Advisor, Customer Experience Regimes, Data Analyst",
+      "employer": "DFT Operator",
+      "location": "Waterloo, South East London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5997269093?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=8C94779F974D1B1401067EB87ACA2C881CC19A9F",
+      "created": "2026-12-10T10:13:31Z",
+      "salary": {
+        "minimum": 38000.0,
+        "maximum": 42000.0,
+        "predicted": false,
+        "raw_minimum": "38000",
+        "raw_maximum": "42000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "South East London",
+        "Waterloo"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5988358138",
+      "title": "Data Analyst – Central London – Hybrid - £53,000",
+      "employer": "Ashdown Group",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5988358138?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=987F7DE6888353FD887020BA4BCF469536BB8EFC",
+      "created": "2026-12-03T17:51:31Z",
+      "salary": {
+        "minimum": 45000.0,
+        "maximum": 53000.0,
+        "predicted": false,
+        "raw_minimum": "45000",
+        "raw_maximum": "53000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5973932408",
+      "title": "Senior/Staff Evaluation Data Analyst (Agentic Search)",
+      "employer": "Nebius",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5973932408?utm_medium=api",
+      "created": "2026-11-21T09:56:48Z",
+      "salary": {
+        "minimum": 64769.7,
+        "maximum": 64769.7,
+        "predicted": true,
+        "raw_minimum": "64769.7",
+        "raw_maximum": "64769.7",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "6000423817",
+      "title": "Data & Policy Analyst",
+      "employer": "Commonwealth Secretariat",
+      "location": "St James's, South West London",
+      "url": "https://www.adzuna.co.uk/jobs/details/6000423817?utm_medium=api",
+      "created": "2026-12-12T01:13:15Z",
+      "salary": {
+        "minimum": 57554.0,
+        "maximum": 57554.0,
+        "predicted": false,
+        "raw_minimum": "57554",
+        "raw_maximum": "57554",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "South West London",
+        "St James's"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5995059325",
+      "title": "Data Analyst - Technology Risk (Data modelling, Power BI, SQL)",
+      "employer": "Hays Specialist Recruitment Limited",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5995059325?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=DA15DCBB7F3F63233D785CF691C38AEB878C182C",
+      "created": "2026-12-09T00:03:40Z",
+      "salary": {
+        "minimum": 156000.0,
+        "maximum": 175500.0,
+        "predicted": false,
+        "raw_minimum": "156000",
+        "raw_maximum": "175500",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5994407983",
+      "title": "Senior Data Analyst - Maternity Cover, 5 month FTC",
+      "employer": "Universal Music",
+      "location": "Kings Cross, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5994407983?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=E024F8A4A934790EB2546D88B494C448F08A0950",
+      "created": "2026-12-08T10:16:06Z",
+      "salary": {
+        "minimum": 50760.52,
+        "maximum": 50760.52,
+        "predicted": true,
+        "raw_minimum": "50760.52",
+        "raw_maximum": "50760.52",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Kings Cross"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5984840689",
+      "title": "Data Analyst - Microsoft, Power BI, MS Fabric, Copilot",
+      "employer": "Hays Technology",
+      "location": "Farringdon, Central London",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984840689?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=58CA3CC6CB510B75269D0AFF945EBFE822D60057",
+      "created": "2026-12-01T15:11:57Z",
+      "salary": {
+        "minimum": 130000.0,
+        "maximum": 182000.0,
+        "predicted": false,
+        "raw_minimum": "130000",
+        "raw_maximum": "182000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "Central London",
+        "Farringdon"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5984983420",
+      "title": "Data Analyst - Microsoft, Power BI, MS Fabric, Copilot",
+      "employer": "Hays Specialist Recruitment Limited",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984983420?se=EODlCy_28RGyivIRQCfCHQ&utm_medium=api&v=4835EE3F9A0E3B0B6852E2F389832C6853EC56AA",
+      "created": "2026-12-01T17:34:45Z",
+      "salary": {
+        "minimum": 130000.0,
+        "maximum": 182000.0,
+        "predicted": false,
+        "raw_minimum": "130000",
+        "raw_maximum": "182000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5986653278",
+      "title": "Senior Investment Data Analyst - Universities Superannuation Scheme Limited",
+      "employer": "Universities Superannuation Scheme Limited",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986653278?utm_medium=api",
+      "created": "2026-12-02T19:37:14Z",
+      "salary": {
+        "minimum": 56112.34,
+        "maximum": 56112.34,
+        "predicted": true,
+        "raw_minimum": "56112.34",
+        "raw_maximum": "56112.34",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5995011080",
+      "title": "Trainee Data Analyst Programme, No Experience Needed | Self Funded",
+      "employer": "Londons Professional Accountants",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5995011080?utm_medium=api",
+      "created": "2026-12-08T22:02:23Z",
+      "salary": {
+        "minimum": 41711.44,
+        "maximum": 41711.44,
+        "predicted": true,
+        "raw_minimum": "41711.44",
+        "raw_maximum": "41711.44",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5980667162",
+      "title": "Business Data Analyst with Actimize – Canary Wharf Docklands London (IT)",
+      "employer": "Nexus Jobs Limited",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5980667162?utm_medium=api",
+      "created": "2026-11-27T12:01:52Z",
+      "salary": {
+        "minimum": 350.0,
+        "maximum": 350.0,
+        "predicted": false,
+        "raw_minimum": "350",
+        "raw_maximum": "350",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5995843793",
+      "title": "Senior Data & AI Analyst",
+      "employer": "Compassrock Real Estate",
+      "location": "Hyde Park, West London",
+      "url": "https://www.adzuna.co.uk/jobs/details/5995843793?utm_medium=api",
+      "created": "2026-12-09T10:28:38Z",
+      "salary": {
+        "minimum": 45000.0,
+        "maximum": 55000.0,
+        "predicted": false,
+        "raw_minimum": "45000",
+        "raw_maximum": "55000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London",
+        "West London",
+        "Hyde Park"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5996803613",
+      "title": "Interim Data Analyst – Business Central – Fully Remote – 3-Month Contract",
+      "employer": "Pearson Carter",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5996803613?utm_medium=api",
+      "created": "2026-12-10T03:37:05Z",
+      "salary": {
+        "minimum": 104000.0,
+        "maximum": 117000.0,
+        "predicted": false,
+        "raw_minimum": "104000",
+        "raw_maximum": "117000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5999331954",
+      "title": "Data Analyst – People Technology (Workday HCM) - 12 month daily-rate contract",
+      "employer": "WPP",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5999331954?utm_medium=api",
+      "created": "2026-12-11T10:16:20Z",
+      "salary": {
+        "minimum": 48737.07,
+        "maximum": 48737.07,
+        "predicted": true,
+        "raw_minimum": "48737.07",
+        "raw_maximum": "48737.07",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5991633932",
+      "title": "Data Quality Analyst - Transaction Monitoring",
+      "employer": "Harvey Nash",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5991633932?utm_medium=api",
+      "created": "2026-12-05T23:48:49Z",
+      "salary": {
+        "minimum": 104000.0,
+        "maximum": 130000.0,
+        "predicted": false,
+        "raw_minimum": "104000",
+        "raw_maximum": "130000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5976696675",
+      "title": "Systems Data & Reporting Analyst - FTC",
+      "employer": "Burger King UK",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5976696675?utm_medium=api",
+      "created": "2026-11-24T04:02:51Z",
+      "salary": {
+        "minimum": 0.0,
+        "maximum": 45000.0,
+        "predicted": false,
+        "raw_minimum": "0",
+        "raw_maximum": "45000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5984983596",
+      "title": "Data and Insights Analyst",
+      "employer": "Marks Sattin",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5984983596?se=hJi4DC_28RGSQKqX0yj_ig&utm_medium=api&v=AF407CA3820618A3724CC43BAD34705BFFC2B383",
+      "created": "2026-12-01T17:34:47Z",
+      "salary": {
+        "minimum": 55000.0,
+        "maximum": 60000.0,
+        "predicted": false,
+        "raw_minimum": "55000",
+        "raw_maximum": "60000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    },
+    {
+      "provider_id": "5986402789",
+      "title": "Senior Analyst - Data Science and Analytics",
+      "employer": "VML",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5986402789?utm_medium=api",
+      "created": "2026-12-02T15:02:59Z",
+      "salary": {
+        "minimum": 43071.47,
+        "maximum": 43071.47,
+        "predicted": true,
+        "raw_minimum": "43071.47",
+        "raw_maximum": "43071.47",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": null
+    },
+    {
+      "provider_id": "5976902114",
+      "title": "Systems Data & Reporting Analyst - FTC - Burger King Whopper Support",
+      "employer": "Burger King",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5976902114?utm_medium=api",
+      "created": "2026-11-24T07:37:14Z",
+      "salary": {
+        "minimum": 0.0,
+        "maximum": 45000.0,
+        "predicted": false,
+        "raw_minimum": "0",
+        "raw_maximum": "45000",
+        "raw_prediction": "0",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": "contract",
+      "contract_time": null
+    },
+    {
+      "provider_id": "5964968215",
+      "title": "Junior Trading Risk Analyst (Systems & Data) - CBCX GROUP LTD",
+      "employer": "CBCX GROUP LTD",
+      "location": "London, UK",
+      "url": "https://www.adzuna.co.uk/jobs/details/5964968215?utm_medium=api",
+      "created": "2026-11-13T21:05:43Z",
+      "salary": {
+        "minimum": 54622.71,
+        "maximum": 54622.71,
+        "predicted": true,
+        "raw_minimum": "54622.71",
+        "raw_maximum": "54622.71",
+        "raw_prediction": "1",
+        "currency": null,
+        "inferred_currency": null,
+        "period": null,
+        "period_source": "unknown",
+        "period_metadata": {}
+      },
+      "area": [
+        "UK",
+        "London"
+      ],
+      "contract_type": null,
+      "contract_time": "full_time"
+    }
+  ],
+  "salary_exclusions": {
+    "ambiguous_period": 80,
+    "contract_separate": 1,
+    "invalid_range": 5
+  },
+  "synthetic": false,
+  "request": {
+    "role": "Data Analyst",
+    "country": "gb",
+    "location": "London",
+    "nationwide": false,
+    "seniority": "any",
+    "max_days_old": null
+  },
+  "search_plan": {
+    "title_variants": [
+      "Data Analyst",
+      "Business Data Analyst",
+      "Data Reporting Analyst",
+      "BI Analyst",
+      "Data Insights Analyst",
+      "Data Analytics Specialist",
+      "Information Analyst",
+      "Metrics Analyst"
+    ],
+    "country": "gb",
+    "location": "London",
+    "seniority": "any",
+    "max_days_old": 90,
+    "target": 200
+  },
+  "clarification_history": [],
+  "notes": [
+    "Search broadening rounds: 2.",
+    "Adzuna HTTP attempts: 5 of 5.",
+    "Posting-analysis requests: 7 of 14. Failed batches: 0.",
+    "Semantic coverage: 133 of 133 in-scope unique postings.",
+    "Retrieved counts include repeat rows. Relevant counts describe the observed sample only.",
+    "Employer names are as listed and may identify agencies.",
+    "Source of salary and vacancy data: The Adzuna API (https://www.adzuna.co.uk/)."
+  ],
+  "assumptions": [
+    "The final search window was 90 days."
+  ],
+  "warnings": [
+    {
+      "code": "http_budget",
+      "message": "The run reached its Adzuna HTTP request limit.",
+      "status": null
+    },
+    {
+      "code": "below_target",
+      "message": "The relevant sample fell below the configured target.",
+      "status": null
+    }
+  ]
+}
