@@ -220,4 +220,17 @@ marimo/_lsp/
 __marimo__/
 
 # Streamlit
-.streamlit/secrets.toml
+/.streamlit/secrets.toml
+
+# TalentAtlas local inputs and reports
+.env.*
+!.env.example
+/reports/
+/assessment/
+
+# Private credentialed assessment evidence
+/samples/01-clear-request/
+/samples/02-ambiguous-request/
+/docs/screenshots/
+
+/samples/.recovery/

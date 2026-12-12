@@ -1,0 +1,1 @@
+"""TalentAtlas Streamlit frontend."""
