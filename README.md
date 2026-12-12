@@ -1,3 +1,5 @@
+[![CI](https://github.com/Saptami191/HireGraph/actions/workflows/ci.yml/badge.svg)](https://github.com/Saptami191/HireGraph/actions/workflows/ci.yml)
+
 # TalentAtlas AI | Talent Market Scout
 
 TalentAtlas turns a natural-language hiring request into a market brief with source links from Adzuna. Gemini extracts the hiring scope, proposes title variants, and chooses calls to a bound LangChain tool. Python filters the sample and calculates the report.
